@@ -1,0 +1,103 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+}
+
+/*  NAVIGATION BAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #eb053f;
+    padding: 15px;
+    color: white;
+}
+
+nav .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/*  HOME PAGE  */
+.home-container {
+    text-align: center;
+    padding: 50px;
+}
+
+/*  ABOUT PAGE  */
+.about-section {
+    width: 80%;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 8px;
+}
+
+.about-section img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: auto;
+    border-radius: 8px;
+}
+
+/*  EVENTS PAGE  */
+.events-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+
+.event-card {
+    width: 250px;
+    background: white;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+}
+
+/*  JOIN FORM */
+.form-container {
+    width: 60%;
+    margin: auto;
+    background: rgb(255, 255, 255);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 10px 20px;
+    background: #eb053f;
+    color: rgb(255, 255, 255);
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background: #eb053f;
+}
